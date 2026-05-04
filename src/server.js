@@ -1,8 +1,8 @@
 import express from "express";
 import bodyParser from "body-parser";
-import viewEngine from "./src/config/viewEngine";
-import initWebRoutes from "./src/route/web";
-import connectDB from "./src/config/configdb";
+import viewEngine from "./config/viewEngine";
+import initWebRoutes from "./route/web";
+import connectDB from "./config/configdb";
 require('dotenv').config();
 
 let app = express();

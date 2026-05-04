@@ -35,7 +35,7 @@ let getFindAllCrud = async (req, res) => {
 let postCRUD = async (req, res) => {
     let message = await CRUDService.createNewUser(req.body);
     console.log(message);
-    return res.send('post crud to server');
+    return res.redirect('/get-crud');
 }
 //hàm lấy dữ liệu để edit
 let getEditCRUD = async (req, res) => {

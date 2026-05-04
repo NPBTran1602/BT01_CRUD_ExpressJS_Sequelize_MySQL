@@ -1,6 +1,6 @@
 import { Sequelize } from 'sequelize';
 
-const sequelize = new Sequelize('crud_db', 'root', '123456', {
+const sequelize = new Sequelize('crud', 'root', '123456', {
   host: 'localhost',
   dialect: 'mysql',
   logging: false,
